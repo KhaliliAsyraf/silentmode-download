@@ -1,7 +1,7 @@
 <?php
 
 // Example path to local file (about 100MB)
-$filePath = __DIR__ . '/hello.csv';
+$filePath = __DIR__ . '/hello.txt';
 
 $apiKey = 'secret123';
 
